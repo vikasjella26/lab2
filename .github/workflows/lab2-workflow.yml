@@ -8,7 +8,7 @@ on:
         type: boolean
         required: false
       
-      custom-message:
+      custom_message:
         description: "Enter a custom message"
         type: string
         required: true
@@ -23,4 +23,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Printing Custom Message
-      run: echo ${{ inputs.custom-message }}
+      run: echo ${{ inputs.custom_message }}
